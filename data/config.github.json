@@ -1,17 +1,18 @@
 {
   "ai": {
     "analysis_concurrency": 1,
-    "api_key_env": "GOOGLE_API_KEY",
+    "api_key_env": "OPENAI_API_KEY",
     "enrichment_concurrency": 1,
     "languages": [
       "zh",
       "en"
     ],
     "max_tokens": 8192,
-    "model": "gemini-4-hydrogen",
-    "provider": "gemini",
+    "model": "openai/gpt-6-luna",
+    "provider": "openai",
     "temperature": 0.3,
-    "throttle_sec": 4.5
+    "throttle_sec": 4.5,
+    "base_url": "https://cloady.com/api/ai/v1"
   },
   "collection": {
     "time_window_hours": 24
